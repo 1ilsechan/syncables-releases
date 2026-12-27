@@ -1,0 +1,7 @@
+<!-- source의 SVG에서 만든 파일 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="80 80 864 864">
+  <clipPath id="app-icon-round"><rect x="80" y="80" width="864" height="864" rx="173"/></clipPath>
+  <g clip-path="url(#app-icon-round)">
+  <linearGradient id="sync-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23262e"/><stop offset="1" stop-color="#14161b"/></linearGradient><rect width="1024" height="1024" fill="url(#sync-bg)"/><path d="M160.0 304.0A80 80 0 0 1 240.0 224.0L784.0 224.0A80 80 0 0 1 864.0 304.0L864.0 448.0A40 40 0 0 1 824.0 488.0L776.9 488.0A24 24 0 0 1 759.9 481.0L632.6 353.6A80 80 0 0 0 519.4 353.6L392.1 481.0A24 24 0 0 1 375.1 488.0L200.0 488.0A40 40 0 0 1 160.0 448.0Z" fill="#b9c1ff"/><path d="M160.0 576.0A40 40 0 0 1 200.0 536.0L375.1 536.0A24 24 0 0 1 392.1 543.0L519.4 670.4A80 80 0 0 0 632.6 670.4L759.9 543.0A24 24 0 0 1 776.9 536.0L824.0 536.0A40 40 0 0 1 864.0 576.0L864.0 720.0A80 80 0 0 1 784.0 800.0L240.0 800.0A80 80 0 0 1 160.0 720.0Z" fill="#7c8cff"/><rect x="472.0" y="408.0" width="208" height="208" rx="32" fill="#ffb347" transform="rotate(45 576 512.0)"/>
+  </g>
+</svg>
