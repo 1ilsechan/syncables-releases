@@ -4,9 +4,9 @@
 
 # Syncables
 
-**음악에서 킥, 스네어, 멜로디, 저음, 보컬이 나오는 순간을 찾아<br>언리얼 조명과 애프터이펙트 마커로 넣어 주는 도구**
+**음악에서 킥, 스네어, 멜로디, 저음, 보컬이 나오는 순간을 찾아<br>언리얼, 블렌더, 시네마 4D의 조명과 애프터이펙트 마커로 넣어 주는 도구**
 
-**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** · [앱](docs/가이드/앱.md) · [언리얼](docs/가이드/언리얼.md) · [애프터이펙트](docs/가이드/애프터이펙트.md)
+**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** · [앱](docs/가이드/앱.md) · [언리얼](docs/가이드/언리얼.md) · [애프터이펙트](docs/가이드/애프터이펙트.md) · [블렌더](docs/가이드/블렌더.md) · [시네마 4D](docs/가이드/시네마4D.md)
 
 <img src="docs/images/재생.gif" width="100%" alt="곡을 재생하면 소리마다 불빛이 켜지는 화면">
 
@@ -30,6 +30,17 @@
 <td valign="top"><b>AE 마커 찍기</b><br>소리마다 마커 레이어를 만듭니다. 최소 세기나 반복 주기로 일부만 골라 찍을 수도 있습니다.</td>
 </tr>
 </table>
+
+### 블렌더와 시네마 4D에도 같은 방법으로
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/보내기_블렌더.png" alt="보내기 탭에서 블렌더를 고르고 킥에 오브젝트 셋을 이은 화면"></td>
+<td width="50%" valign="top"><img src="docs/images/보내기_시네마4D.png" alt="보내기 탭에서 시네마 4D를 고르고 킥에 조명 넷을 이은 화면"></td>
+</tr>
+</table>
+
+**보내기** 탭 맨 위에서 프로그램만 바꾸면 됩니다. 조명의 밝기와 색, 재질, 움직임, 표시 전환, 카메라 컷과 초점 거리가 소리에 맞춰 바뀌고, 배분 방식과 커브 형태도 그대로 씁니다. 되돌리기 한 번으로 받기 전으로 돌아갑니다. [블렌더](docs/가이드/블렌더.md) · [시네마 4D](docs/가이드/시네마4D.md)
 
 ### 마커를 옮기면 깜빡임이 따라옵니다
 
@@ -73,7 +84,13 @@
 
 **아이디어 보기**를 누르면 이 곡의 소리와 레벨에 맞는 연출을 셋 골라 보여 줍니다. **담기**를 누르면 보내기 화면에 그대로 채워집니다. 누르지 않으면 아무 말도 하지 않습니다. [자세히](docs/가이드/앱.md#연출-아이디어)
 
-### 보내기 전에 어떻게 보이는지
+### 보내기 전에 앱에서 무대를 재생해 봅니다
+
+<img src="docs/images/모의_무대.png" width="100%" alt="받아 온 조명 자리에 보라색 빛과 바닥 조명이 켜진 모의 무대. 아래에 타임라인이 있다">
+
+조명의 자리를 받아 와 어떤 순서로 켜지는지 음악과 함께 봅니다. 설정을 바꾸면 바로 다시 그립니다. 밝기와 번짐은 어림입니다. [자세히](docs/가이드/앱.md#모의-무대)
+
+### 항목마다 무엇이 바뀌는지
 
 <img src="docs/images/미리보기.webp" width="100%" alt="밝기, 색, 재질, 오로라, 번개, 움직임, 줌, 파티클이 움직이는 미리보기">
 
@@ -96,18 +113,20 @@
 
 ## 바로 시작하기
 
-<img src="docs/images/시작.png" width="100%" alt="1 앱 설치, 2 작업 폴더 고르기, 3 분석 도구 설치, 4 음원 끌어다 놓기, 5 언리얼과 AE 연결">
+<img src="docs/images/시작.png" width="100%" alt="1 앱 설치, 2 작업 폴더 고르기, 3 분석 도구 설치, 4 음원 끌어다 놓기, 5 쓸 프로그램 연결">
 
 **[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** 에서 `Syncables_…_x64-setup.exe`를 받습니다. 다음 버전부터는 [앱 안에서 업데이트](docs/가이드/앱.md#6-업데이트하기)합니다.
 
 
-<img src="docs/images/필요한_것.png" width="100%" alt="Windows 11(새 곡 분석에는 NVIDIA 그래픽카드), 언리얼 5.8과 5.9, 애프터이펙트 2025와 2026, 빈 공간 5GB">
+<img src="docs/images/필요한_것.png" width="100%" alt="Windows 11(새 곡 분석에는 NVIDIA 그래픽카드), 언리얼 5.8과 5.9, 애프터이펙트 2025와 2026, 블렌더와 시네마 4D, 빈 공간 5GB">
 
 ## 가이드
 
 <a href="docs/가이드/앱.md"><img src="docs/images/가이드_앱.png" width="32.5%" alt="앱 쓰기: 설치부터 보내기까지, 단축키, 자주 막히는 곳"></a>
 <a href="docs/가이드/언리얼.md"><img src="docs/images/가이드_언리얼.png" width="32.5%" alt="언리얼: 조명과 하늘에 키 넣기, 깜빡임 붙이기"></a>
 <a href="docs/가이드/애프터이펙트.md"><img src="docs/images/가이드_애프터이펙트.png" width="32.5%" alt="애프터이펙트: 마커, 스토리보드, 가사, 깜빡임, 레이어 맞추기"></a>
+<a href="docs/가이드/블렌더.md"><img src="docs/images/가이드_블렌더.png" width="32.5%" alt="블렌더: 조명, 재질, 카메라에 키와 마커 넣기"></a>
+<a href="docs/가이드/시네마4D.md"><img src="docs/images/가이드_시네마4D.png" width="32.5%" alt="시네마 4D: 조명, 재질, 카메라에 키와 마커 넣기"></a>
 
 ## 아직 확인하지 않은 것
 
