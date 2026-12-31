@@ -113,9 +113,9 @@
 
 ## 바로 시작하기
 
-<img src="docs/images/시작.png" width="100%" alt="1 앱 설치, 2 작업 폴더 고르기, 3 분석 도구 설치, 4 음원 끌어다 놓기, 5 쓸 프로그램 연결">
+<img src="docs/images/시작.png" width="100%" alt="1 앱 설치, 2 작업 폴더 고르기, 3 로그인, 4 분석 도구 설치, 5 음원 끌어다 놓기, 6 쓸 프로그램 연결">
 
-**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** 에서 `Syncables_…_x64-setup.exe`를 받습니다. 다음 버전부터는 [앱 안에서 업데이트](docs/가이드/앱.md#6-업데이트하기)합니다.
+**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** 에서 `Syncables_…_x64-setup.exe`를 받습니다. 처음 열 때 라이터블에 등록된 구글 계정으로 한 번 로그인합니다. 다음 버전부터는 [앱 안에서 업데이트](docs/가이드/앱.md#6-업데이트하기)합니다.
 
 
 <img src="docs/images/필요한_것.png" width="100%" alt="Windows 11(새 곡 분석에는 NVIDIA 그래픽카드), 언리얼 5.8과 5.9, 애프터이펙트 2025와 2026, 블렌더와 시네마 4D, 빈 공간 5GB">
