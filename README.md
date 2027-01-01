@@ -6,7 +6,7 @@
 
 **음악에서 킥, 스네어, 멜로디, 저음, 보컬이 나오는 순간을 찾아<br>언리얼, 블렌더, 시네마 4D의 조명과 애프터이펙트 마커로 넣어 주는 도구**
 
-**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** · [앱](docs/가이드/앱.md) · [언리얼](docs/가이드/언리얼.md) · [애프터이펙트](docs/가이드/애프터이펙트.md) · [블렌더](docs/가이드/블렌더.md) · [시네마 4D](docs/가이드/시네마4D.md)
+**[설치 파일 내려받기](https://github.com/1ilsechan/syncables-releases/releases/latest)** · [앱](docs/가이드/앱.md) · [언리얼](docs/가이드/언리얼.md) · [애프터이펙트](docs/가이드/애프터이펙트.md) · [블렌더](docs/가이드/블렌더.md) · [시네마 4D](docs/가이드/시네마4D.md) · [패치노트](패치노트.md)
 
 <img src="docs/images/재생.gif" width="100%" alt="곡을 재생하면 소리마다 불빛이 켜지는 화면">
 
